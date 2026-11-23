@@ -39,7 +39,7 @@ Förderkennzeichen: 031L0324B
 
 ## Projektseite
 
-- (Projektseite)[https://episerve.zib.de/]
+- [Projektseite](https://episerve.zib.de/)
 
 - Beschreibung des Verbundsprojekts auf der Seite des [BMFTR](https://www.gesundheitsforschung-bmftr.de/de/modellierungsnetz-episerve-daten-und-simulationsplattform-zur-unterstutzung-von-analysen-19549.php)
 
